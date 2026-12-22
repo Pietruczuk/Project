@@ -1,10 +1,15 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "chad-simulation"
 version = "0.1"
 description = "Hybrid multiscale hysteretic model for bipolar II disorder"
 readme = "README.md"
 requires-python = ">=3.13"
-authors = [{ name = "Krzysztof Pietruczuk" }]
+authors = [{ name = "Krzysztof Pietruczuk" },
+           { name = "Janusz Przewocki"}]
 
 dependencies = [
     "pandas",
@@ -18,3 +23,6 @@ dependencies = [
     "dvc",
     "dvc-ssh"
 ]
+
+[tool.setuptools.packages.find]
+where = ["src"]
