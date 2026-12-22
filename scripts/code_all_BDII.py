@@ -9,7 +9,7 @@
 # Zmieniamy położenia par progów; równania z_t i y_t są niezmienione.
 # D*, H* są stanami matematycznymi, a nie diagnozami klinicznymi.
 # Zwykłe uruchomienie wykonuje wszystkie 5 oryginalnych eksperymentów (sekcje 10–15),
-# a następnie dodatkową kalibrację i analizę mu. Nie trzeba podawać flagi --full.
+# a następnie dodatkową kalibrację i analizę mu.
 # ==============================================================================================================
 
 import numpy as np

@@ -33,6 +33,20 @@ Synchronize the environment with the requirements file:
 pip-sync
 ```
 
+Install the project package (`bipolar_model` from `src/`) in editable mode, so that the scripts in `scripts/` can import it:
+
+```bash
+pip install -e .
+```
+
+**Remark** `pip-sync` removes packages that are not listed in requirements.txt, including this editable install. Run `pip install -e .` again after every `pip-sync`.
+
+Run the experiments:
+
+```bash
+python scripts/code_all_BDII.py [--experiments-only | --calibration-only]
+```
+
 **Remark** In case of changing the requirements in pyproject.toml, run the following command to update the requirements.txt file:
 
 ```bash
